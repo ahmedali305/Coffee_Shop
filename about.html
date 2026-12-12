@@ -9,6 +9,7 @@
       href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="shortcut icon" href="photos/Icons/fav.svg" type="image/x-icon" />
     <title>About Us</title>
@@ -25,9 +26,22 @@
           <nav
             class="hidden md:flex gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
           >
-            <a href="index.html" target="_blank">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="CreateYourPlan.html">Create Your Plan</a>
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="index.html"
+              >Home</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="about.html"
+              target="_blank"
+              >About Us</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="CreateYourPlan.html"
+              >Create Your Plan</a
+            >
           </nav>
           <div class="w-4 h-4 md:hidden">
             <img src="photos/Icons/list.svg" alt="" />
@@ -129,42 +143,51 @@
         </div>
         <!-- 2 -->
         <div
-  class="absolute left-1/2 -translate-x-1/2 -top-20.5 md:-top-56 lg:left-auto lg:right-21.25 lg:translate-x-0 lg:-top-22"
->
-  <img
-    class="w-70 h-39 md:w-143.25 md:h-75 lg:w-111.25 lg:h-118.5 object-cover object-center rounded-md"
-    src="photos/p-about/cup.svg"
-    alt="Cup of coffee"
-  />
-</div>
+          class="absolute left-1/2 -translate-x-1/2 -top-20.5 md:-top-56 lg:left-auto lg:right-21.25 lg:translate-x-0 lg:-top-22"
+        >
+          <img
+            class="w-70 h-39 md:w-143.25 md:h-75 lg:w-111.25 lg:h-118.5 object-cover object-center rounded-md"
+            src="photos/p-about/cup.svg"
+            alt="Cup of coffee"
+          />
+        </div>
       </div>
     </section>
     <!-- end ............................. -->
 
     <!-- places  -->
     <section class="flex justify-center mb-20 md:mb-24 lg:mb-35">
-      <div class="w-85.75 md:w-176 lg:w-261.25 flex flex-col gap-16 text-center md:text-start">
+      <div
+        class="w-85.75 md:w-176 lg:w-261.25 flex flex-col gap-16 text-center md:text-start"
+      >
         <h2
           class="font-black font-[Fraunces] text-2xl leading-[150%] text-neutral-500"
         >
           Our headquarters
         </h2>
         <!-- our_places -->
-        <div class="flex gap-6 md:gap-17 lg:gap-24 flex-col md:flex-row ">
-          
+        <div class="flex gap-6 md:gap-17 lg:gap-24 flex-col md:flex-row">
           <!-- 1 ...............-->
-          
-<div class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start">            
-  <img class="w-10 h-12.25" src="photos/p-about/UK Map.svg" alt="Uk" />
+
+          <div
+            class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start"
+          >
+            <img
+              class="w-10 h-12.25"
+              src="photos/p-about/UK Map.svg"
+              alt="Uk"
+            />
             <!-- text  -->
-            <div class="flex flex-col gap-6 ">
+            <div class="flex flex-col gap-6">
               <h3
                 class="font-black font-[Fraunces] text-[32px] leading-[114%] text-neutral-900 wrap-break-word md:text-nowrap"
               >
                 United Kingdom
               </h3>
               <!-- a  -->
-              <div class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900">
+              <div
+                class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900"
+              >
                 <p>68 Asfordby Rd</p>
                 <p>Alcaston</p>
                 <p>SY6 1YA</p>
@@ -172,11 +195,17 @@
               </div>
             </div>
           </div>
-          
+
           <!-- 2 ........ -->
-          
-<div class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start">            
-  <img class="w-10 h-12.25" src="photos/p-about/Canada Map.svg" alt="Canada" />
+
+          <div
+            class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start"
+          >
+            <img
+              class="w-10 h-12.25"
+              src="photos/p-about/Canada Map.svg"
+              alt="Canada"
+            />
             <!-- text  -->
             <div class="flex flex-col gap-6">
               <h3
@@ -184,8 +213,10 @@
               >
                 Canada
               </h3>
-             <!-- a  -->
-              <div class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900">
+              <!-- a  -->
+              <div
+                class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900"
+              >
                 <p>1528 Eglinton Avenue</p>
                 <p>Toronto</p>
                 <p>Ontario M4P 1A6</p>
@@ -193,20 +224,28 @@
               </div>
             </div>
           </div>
-          
+
           <!-- 3 ...............-->
-          
-<div class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start">            
-  <img class="w-10 h-12.25" src="photos/p-about/Australia Map.svg" alt="Australia" />
+
+          <div
+            class="w-full flex flex-col gap-8 md:gap-10 items-center md:items-start"
+          >
+            <img
+              class="w-10 h-12.25"
+              src="photos/p-about/Australia Map.svg"
+              alt="Australia"
+            />
             <!-- text  -->
-            <div class="flex flex-col gap-6 ">
+            <div class="flex flex-col gap-6">
               <h3
                 class="font-black font-[Fraunces] text-[32px] leading-[114%] text-neutral-900"
               >
                 Australia
               </h3>
               <!-- a  -->
-              <div class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900">
+              <div
+                class="flex flex-col items-center md:items-start text-center md:text-start text-neutral-900"
+              >
                 <p>36 Swanston Street</p>
                 <p>Kewell</p>
                 <p>Victoria</p>
@@ -219,7 +258,7 @@
     </section>
     <!-- end ............................. -->
 
-     <!-- footer -->
+    <!-- footer -->
     <footer
       class="flex justify-center items-center mt-20 mb-6 md:mb-10 lg:mt-35"
     >
@@ -234,29 +273,42 @@
         <nav
           class="flex flex-wrap justify-center gap-5 lg:gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
         >
-          <a class="whitespace-nowrap" href="#">Home</a>
-          <a class="whitespace-nowrap" href="#">About Us</a>
-          <a class="whitespace-nowrap" href="#">Create Your Plan</a>
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="about.html"
+            target="_blank"
+            >About Us</a
+          >
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="CreateYourPlan.html"
+            >Create Your Plan</a
+          >
         </nav>
         <div class="flex justify-center items-center gap-5 lg:gap-6">
-          <a href="#"
-            ><img
-              class="w-5 h-5 lg:w-6 lg:h-6"
-              src="photos/Icons/facebook.svg"
-              alt="Facebook"
-          /></a>
-          <a href="#"
-            ><img
-              class="w-5 h-4 lg:w-6 lg:h-5"
-              src="photos/Icons/twi.svg"
-              alt="Twitter"
-          /></a>
-          <a href="#"
-            ><img
-              class="w-5 h-5 lg:w-6 lg:h-6"
-              src="photos/Icons/insta.svg"
-              alt="Instagram"
-          /></a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-square-facebook"></i>
+          </a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
         </div>
       </div>
     </footer>

@@ -11,6 +11,7 @@
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
     <link rel="shortcut icon" href="photos/Icons/fav.svg" type="image/x-icon" />
     <title>CoffeeShop</title>
   </head>
@@ -26,12 +27,25 @@
           <nav
             class="hidden md:flex gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
           >
-            <a href="index.html">Home</a>
-            <a href="about.html" target="_blank">About Us</a>
-            <a href="CreateYourPlan.html">Create Your Plan</a>
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="index.html"
+              >Home</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="about.html"
+              target="_blank"
+              >About Us</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="CreateYourPlan.html"
+              >Create Your Plan</a
+            >
           </nav>
           <div class="w-4 h-4 md:hidden">
-            <img src="photos/Icons/list.svg" alt="" />
+            <img src="photos/Icons/list.svg" alt="list" />
           </div>
         </div>
         <!-- div 2 -->
@@ -58,11 +72,12 @@
               expertly curated artisan coffees from our best roasters delivered
               directly to your door, at your schedule.
             </p>
-            <button
-              class="py-4 px-8 bg-teal-600 w-54.5 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 rounded-md cursor-pointer"
+            <a
+              href="CreateYourPlan.html"
+              class="block transition duration-300 hover:bg-teal-300 py-4 px-8 bg-teal-600 w-54.5 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 rounded-md cursor-pointer"
             >
               Create your plan
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -354,11 +369,12 @@
         </div>
         <!-- 2 -->
         <div class="flex justify-center md:justify-start">
-          <button
-            class="font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
+          <a
+            href="CreateYourPlan.html"
+            class="block transition duration-300 hover:bg-teal-300 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
           >
             Create your plan
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -379,29 +395,42 @@
         <nav
           class="flex flex-wrap justify-center gap-5 lg:gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
         >
-          <a class="whitespace-nowrap" href="#">Home</a>
-          <a class="whitespace-nowrap" href="#">About Us</a>
-          <a class="whitespace-nowrap" href="#">Create Your Plan</a>
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="about.html"
+            target="_blank"
+            >About Us</a
+          >
+          <a
+            class="transition duration-300 hover:text-neutral-50 whitespace-nowrap"
+            href="CreateYourPlan.html"
+            >Create Your Plan</a
+          >
         </nav>
         <div class="flex justify-center items-center gap-5 lg:gap-6">
-          <a href="#"
-            ><img
-              class="w-5 h-5 lg:w-6 lg:h-6"
-              src="photos/Icons/facebook.svg"
-              alt="Facebook"
-          /></a>
-          <a href="#"
-            ><img
-              class="w-5 h-4 lg:w-6 lg:h-5"
-              src="photos/Icons/twi.svg"
-              alt="Twitter"
-          /></a>
-          <a href="#"
-            ><img
-              class="w-5 h-5 lg:w-6 lg:h-6"
-              src="photos/Icons/insta.svg"
-              alt="Instagram"
-          /></a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-square-facebook"></i>
+          </a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+          <a
+            href="#"
+            class="text-neutral-50 text-[20px] lg:text-[24px] transition duration-300 hover:text-orange-200"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
         </div>
       </div>
     </footer>
