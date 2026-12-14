@@ -11,7 +11,7 @@
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/all.min.css" />
     <link rel="shortcut icon" href="photos/Icons/fav.svg" type="image/x-icon" />
     <title>CoffeeShop</title>
   </head>
@@ -27,12 +27,26 @@
           <nav
             class="hidden md:flex gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
           >
-            <a href="#">Home</a>
-            <a href="#">About Us</a>
-            <a href="#">Create Your Plan</a>
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="index.html"
+              >Home</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="about.html"
+              target="_blank"
+              >About Us</a
+            >
+            <a
+              class="transition duration-300 hover:text-neutral-900"
+              href="CreateYourPlan.html"
+              target="_blank"
+              >Create Your Plan</a
+            >
           </nav>
           <div class="w-4 h-4 md:hidden">
-            <img src="photos/Icons/list.svg" alt="" />
+            <img src="photos/Icons/list.svg" alt="list" />
           </div>
         </div>
         <!-- div 2 -->
@@ -59,11 +73,12 @@
               expertly curated artisan coffees from our best roasters delivered
               directly to your door, at your schedule.
             </p>
-            <button
-              class="py-4 px-8 bg-teal-600 w-54.5 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 rounded-md cursor-pointer"
+            <a
+              href="CreateYourPlan.html"
+              class="block transition duration-300 hover:bg-teal-300 py-4 px-8 bg-teal-600 w-54.5 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 rounded-md cursor-pointer"
             >
               Create your plan
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -355,17 +370,18 @@
         </div>
         <!-- 2 -->
         <div class="flex justify-center md:justify-start">
-          <button
-            class="font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
+          <a
+            href="CreateYourPlan.html"
+            class="block transition duration-300 hover:bg-teal-300 font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
           >
             Create your plan
-          </button>
+          </a>
         </div>
       </div>
     </section>
     <!-- end ............................ -->
 
-     <!-- footer -->
+    <!-- footer -->
     <footer
       class="flex justify-center items-center mt-20 mb-6 md:mb-10 lg:mt-35"
     >
